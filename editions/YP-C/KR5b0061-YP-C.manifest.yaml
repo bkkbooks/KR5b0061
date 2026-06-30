@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR5b0061/YP-C/v1
+canonical_location: https://kanripo.org/bkk/KR5b0061/YP-C/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 太上靈寶洪福滅罪像名經
+  date: '2015-08-28 23:48:09.897581'
+  source:
+    repository: kanripo
+    path: KR5b0061
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+  edition:
+    short: YP-C
+    label: 【原版道藏輯要】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5b0061_000-YP-C.yaml, hash: 'sha256:84c5053f33c6a4abe7f1f89c3780d2bc05fe96b53ae5d06bc086de726d40d411'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5b0061_000-YP-C.markers.yaml, hash: 'sha256:14ecce20ce689814156376342c13a55ad0fcf00d6ef3e71d975e54e9ce998a36'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5b0061_YP-C_04fangji-05-0055a
+    span:
+    - body
+    - 0
+    - 7001
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:019b11ed67597bd97aa66329bba477c7cd381582410ea4961d8f7d341f9bdb53
